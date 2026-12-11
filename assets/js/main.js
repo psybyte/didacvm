@@ -32,24 +32,11 @@
 
   applyLang(lang);
 
-  function syncAside() {
-    const current = $(".block.is-current") || $(".block");
-    if (!current) return;
-    const num = $("#aside-num");
-    const time = $("#aside-time");
-    const org = $("#aside-org");
-    if (!num || !time || !org) return;
-    num.textContent = current.dataset.block;
-    time.textContent = $(".block__role .mono", current).textContent;
-    org.textContent = $("h3", current).textContent;
-  }
-
   $$("[data-lang]").forEach((btn) => {
     btn.addEventListener("click", () => {
       applyLang(btn.dataset.lang);
       const tamper = $("#tamper");
       if (tamper && tamper.getAttribute("aria-pressed") === "true") tamper.textContent = t("chain.stop");
-      syncAside();
       if (window.__chain) window.__chain.remine();
     });
   });
@@ -228,16 +215,10 @@
 
     $("#remine").addEventListener("click", remine);
 
-    const asideNum = $("#aside-num");
-    const asideTime = $("#aside-time");
-    const asideOrg = $("#aside-org");
     const follow = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
         chain.forEach((b) => b.el.classList.toggle("is-current", b.el === entry.target));
-        asideNum.textContent = entry.target.dataset.block;
-        asideTime.textContent = $(".block__role .mono", entry.target).textContent;
-        asideOrg.textContent = $("h3", entry.target).textContent;
       });
     }, { rootMargin: "-40% 0px -50% 0px" });
     $$(".block").forEach((el) => follow.observe(el));
