@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Didac Vallhonesta Mendoza — Programmer &amp; Developer</title>
+  <meta name="description" content="Didac Vallhonesta Mendoza is a programmer and developer in Barcelona. Full stack for almost ten years, music as Didac V.M., glitch photographs as purple.gl1tch.">
+  <meta name="theme-color" content="#0c0c0b">
+  <link rel="canonical" href="https://psybyte.github.io/didacvm/">
+  <meta property="og:title" content="Didac Vallhonesta Mendoza — Programmer &amp; Developer">
+  <meta property="og:description" content="Programmer and developer in Barcelona. Full stack, music as Didac V.M., glitch photographs as purple.gl1tch.">
+  <meta property="og:url" content="https://psybyte.github.io/didacvm/">
+  <meta property="og:type" content="profile">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      try {
+        var t = localStorage.getItem("didacvm-theme");
+        if (t === "light" || t === "dark") d.dataset.theme = t;
+        if (localStorage.getItem("didacvm-lang") === "es") {
+          d.lang = "es";
+          d.dataset.lang = "es";
+          d.classList.add("i18n-pending");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>html.i18n-pending body { visibility: hidden; }</style>
+  <noscript><style>html.i18n-pending body { visibility: visible; }</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Didac Vallhonesta Mendoza",
+    "url": "https://psybyte.github.io/didacvm/",
+    "jobTitle": "Programmer and Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" },
+    "email": "vallhonesta2@gmail.com",
+    "telephone": "+34658026189",
+    "alumniOf": { "@type": "EducationalOrganization", "name": "Monlau" },
+    "knowsLanguage": ["ca", "es", "en"],
+    "sameAs": [
+      "https://www.linkedin.com/in/didac-vallhonesta-mendoza-10149212a",
+      "https://didacvm.bandcamp.com/",
+      "https://open.spotify.com/artist/3RDfBjQJpd2E9iW1OG8zkF",
+      "https://soundcloud.com/purplehue95",
+      "https://www.instagram.com/purple.gl1tch/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <header class="nav">
+    <a class="nav__brand" href="#top" aria-label="Didac Vallhonesta Mendoza">
+      <span class="nav__mark">DV</span>
+      <span class="hide-sm">Didac Vallhonesta</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#about"><span class="mono">01</span><span data-i18n="nav.about">About</span></a>
+      <a href="#practice"><span class="mono">02</span><span data-i18n="nav.practice">Practice</span></a>
+      <a href="#chain"><span class="mono">03</span><span data-i18n="nav.experience">Experience</span></a>
+      <a href="#stack"><span class="mono">05</span><span data-i18n="nav.stack">Stack</span></a>
+      <a href="#music"><span class="mono">06</span><span data-i18n="nav.music">Music</span></a>
+      <a href="#contact"><span class="mono">08</span><span data-i18n="nav.contact">Contact</span></a>
+    </nav>
+    <div class="nav__end">
+      <p class="nav__status mono"><span class="pulse" aria-hidden="true"></span><span>BCN <time id="clock">--:--</time></span></p>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="btn btn--ghost theme-toggle" type="button" id="theme" aria-label="Switch to light theme" aria-pressed="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <a class="btn btn--solid mono" href="#contact" data-i18n="nav.talk">Let’s talk</a>
+      <button class="btn btn--ghost mono menu-toggle" type="button" id="menu-open" aria-expanded="false" aria-controls="menu" data-i18n="nav.menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu__top mono">
+      <span data-i18n="nav.index">Index</span>
+      <button type="button" id="menu-close" data-i18n="nav.close">Close</button>
+    </div>
+    <nav class="menu__links" aria-label="Sections">
+      <a href="#about"><span class="mono">01</span><span data-i18n="nav.about">About</span></a>
+      <a href="#practice"><span class="mono">02</span><span data-i18n="nav.practice">Practice</span></a>
+      <a href="#chain"><span class="mono">03</span><span data-i18n="nav.experience">Experience</span></a>
+      <a href="#education"><span class="mono">04</span><span data-i18n="nav.education">Education</span></a>
+      <a href="#stack"><span class="mono">05</span><span data-i18n="nav.stack">Stack</span></a>
+      <a href="#music"><span class="mono">06</span><span data-i18n="nav.music">Music</span></a>
+      <a href="#gallery"><span class="mono">07</span><span data-i18n="nav.gallery">Gallery</span></a>
+      <a href="#contact"><span class="mono">08</span><span data-i18n="nav.contact">Contact</span></a>
+    </nav>
+    <div class="menu__foot mono">
+      <a href="mailto:vallhonesta2@gmail.com">vallhonesta2@gmail.com</a>
+      <a href="https://www.linkedin.com/in/didac-vallhonesta-mendoza-10149212a" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a id="cv-link" href="assets/cv/didac-vallhonesta-mendoza-en.pdf" download data-i18n="contact.cv">Download CV</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="hero__meta mono">
+        <span data-i18n="hero.role">Programmer &amp; Developer</span>
+        <span data-i18n="hero.span">Curriculum vitae, 2012 → 2026</span>
+        <span data-i18n="hero.place">Barcelona · Catalonia</span>
+      </p>
+      <h1 class="hero__title">
+        <span>Didac</span>
+        <span>Vallhonesta</span>
+        <span>Mendoza</span>
+      </h1>
+      <p class="hero__kicker" data-i18n="hero.kicker" data-i18n-html>Software by day, <em>noise</em> after. The picture is finished when it <em>breaks</em>.</p>
+      <div class="hero__layout">
+        <div>
+          <p class="hero__intro" data-i18n="hero.intro" data-i18n-html>Full stack developer for almost ten years, then the work I keep when the job ends: programs, music as <strong>Didac V.M.</strong>, and photographs edited until they glitch, as <strong>purple.gl1tch</strong>. I learn the language the project needs.</p>
+          <dl class="hero__facts">
+            <div><dt class="mono" data-i18n="fact.now">Now</dt><dd data-i18n="fact.nowv">Independent</dd></div>
+            <div><dt class="mono" data-i18n="fact.last">Last role</dt><dd data-i18n="fact.lastv">Full stack, III</dd></div>
+            <div><dt class="mono" data-i18n="fact.focus">Focus</dt><dd data-i18n="fact.focusv">Code, sound, image</dd></div>
+            <div><dt class="mono" data-i18n="fact.base">Base</dt><dd data-i18n="fact.basev">Barcelona</dd></div>
+          </dl>
+          <a class="hero__scroll mono" href="#chain">
+            <span data-i18n="hero.scroll">Read the chain</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+        <figure class="portrait">
+          <img src="assets/img/portrait.jpg" width="640" height="800" alt="Didac Vallhonesta Mendoza">
+          <figcaption class="mono"><span>Fig. 01</span><span>Didac Vallhonesta Mendoza</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <ul class="marquee__list">
+          <li>.NET Core</li><li>ASP.NET</li><li>Angular</li><li>TypeScript</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Kubernetes</li><li>Azure</li><li>OCR</li><li>Soft Sumind</li><li>Core ERP</li><li>Didac V.M.</li><li>purple.gl1tch</li>
+        </ul>
+        <ul class="marquee__list">
+          <li>.NET Core</li><li>ASP.NET</li><li>Angular</li><li>TypeScript</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Kubernetes</li><li>Azure</li><li>OCR</li><li>Soft Sumind</li><li>Core ERP</li><li>Didac V.M.</li><li>purple.gl1tch</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <header class="section__head">
+        <span class="mono section__index">01</span>
+        <h2 class="mono section__label" data-i18n="about.label">About</h2>
+      </header>
+      <p class="manifesto__text" data-i18n="about.text" data-i18n-html>A new project does not put me off. I learn quickly, I am easy to work with, and I try to make what I deliver <em>clear enough to use</em>. Graphic design came first. Software stayed.</p>
+    </section>
+
+    <section class="section" id="practice">
+      <header class="section__head">
+        <span class="mono section__index">02</span>
+        <h2 class="mono section__label" data-i18n="practice.label">Practice</h2>
+      </header>
+      <div class="lanes">
+        <article class="lane">
+          <p class="mono lane__tag">01</p>
+          <h3 data-i18n="lane.code">Code</h3>
+          <p data-i18n="lane.codeText">The day job was development: systems that have to work, mostly backend, still hands-on.</p>
+        </article>
+        <article class="lane">
+          <p class="mono lane__tag">02</p>
+          <h3 data-i18n="lane.sound">Sound</h3>
+          <p data-i18n="lane.soundText">Music is the fixation. I write it, master it, and put it out as Didac V.M.</p>
+        </article>
+        <article class="lane">
+          <p class="mono lane__tag">03</p>
+          <h3 data-i18n="lane.image">Image</h3>
+          <p data-i18n="lane.imageText">Photos get cut, shifted and coloured until the picture breaks on purpose.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="chain">
+      <header class="section__head">
+        <span class="mono section__index">03</span>
+        <h2 class="mono section__label" data-i18n="chain.label">Experience</h2>
+      </header>
+      <div class="chain__intro">
+        <h3 class="chain__title" data-i18n="chain.title" data-i18n-html>The <em>chain</em></h3>
+        <div class="chain__lede">
+          <p data-i18n="chain.lede">Each role is hashed with SHA-256 in your browser and linked to the block before it. Change a line and every newer block breaks until you re-mine the chain.</p>
+          <div class="chain__controls">
+            <button class="btn btn--ghost mono" type="button" id="tamper" aria-pressed="false" data-i18n="chain.tamper">Tamper with history</button>
+            <button class="btn btn--solid mono" type="button" id="remine" hidden data-i18n="chain.remine">Re-mine the chain</button>
+          </div>
+          <p class="mono chain__hint" id="tamper-hint" hidden data-i18n="chain.hint">Edit a bullet. The hash is the proof.</p>
+        </div>
+      </div>
+      <div class="chain-layout">
+        <aside class="chain__aside" aria-hidden="true">
+          <div class="chain__sticky">
+            <p class="chain__num"><i>№</i> <span id="aside-num">04</span></p>
+            <p class="mono" id="aside-time">2026 —</p>
+            <p id="aside-org">Independent</p>
+          </div>
+        </aside>
+        <ol class="blocks">
+          <li class="block" data-block="04" data-time="2026 —" data-org="Independent">
+            <div class="block__meta mono">
+              <span class="block__id">04</span>
+              <span>Barcelona</span>
+              <span class="block__status" data-status data-i18n="chain.linking">Linking…</span>
+            </div>
+            <h3 data-i18n="b4.org">Independent</h3>
+            <p class="block__role"><span data-i18n="b4.role">Software, music, image</span><span class="mono" data-i18n="b4.time">2026 —</span></p>
+            <div data-content>
+              <ul class="block__list">
+                <li data-i18n="b4.1">Programs and utilities, mostly when the problem is visual or a game: shader systems, live shader viewers, textures and physics in mods.</li>
+                <li data-i18n="b4.2">Music written and mastered, released as Didac V.M. on Bandcamp, Spotify and SoundCloud.</li>
+                <li data-i18n="b4.3">Photographs edited until they glitch, published as purple.gl1tch.</li>
+                <li data-i18n="b4.4">The list does not close. If something else comes up, I learn it and I do it.</li>
+              </ul>
+            </div>
+            <ul class="tags mono"><li>C#</li><li>shaders</li><li>Python</li><li>Photoshop</li></ul>
+            <dl class="block__hash mono">
+              <div><dt>prev</dt><dd data-prev>0000000000…000000</dd></div>
+              <div><dt>hash</dt><dd data-hash>—</dd></div>
+              <div><dt>nonce</dt><dd data-nonce>0000</dd></div>
+            </dl>
+          </li>
+          <li class="block" data-block="03" data-time="2018 — 2026" data-org="Ingeniería Informática Interactiva">
+            <div class="block__meta mono">
+              <span class="block__id">03</span>
+              <span data-i18n="b3.where">Barcelona · Mollet del Vallès</span>
+              <span class="block__status" data-status data-i18n="chain.linking">Linking…</span>
+            </div>
+            <h3 data-i18n="b3.org">Ingeniería Informática Interactiva</h3>
+            <p class="block__role"><span data-i18n="b3.role">Full stack developer</span><span class="mono" data-i18n="b3.time">Feb 2018 — Aug 2026</span></p>
+            <div data-content>
+              <ul class="block__list">
+                <li data-i18n="b3.1">Technical support, B2B mobile apps for orders, eCommerce sites and portals for photovoltaic installation studies.</li>
+                <li data-i18n="b3.2">Satellite services using OCR and AI to extract data from delivery notes, invoices and other commercial documents.</li>
+                <li data-i18n="b3.3">Five years on the migration to the Core ERP: .NET Core, ASP.NET MVC, microservices, RabbitMQ, PostgreSQL and Podman/Kubernetes. Mostly backend, also JavaScript, TypeScript and Angular, and DevOps on Azure.</li>
+                <li data-i18n="b3.4">Client accounts on Azure and Exchange Online, over IMAP and POP, for mail from Soft Sumind and from Core.</li>
+                <li data-i18n="b3.5">A decompile-and-compile system so the Visual FoxPro ERP could be versioned on GitHub. Trained the team on Scrum, GitHub, Jira and Jenkins.</li>
+              </ul>
+            </div>
+            <ul class="tags mono"><li>.NET Core</li><li>ASP.NET MVC</li><li>Angular</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Kubernetes</li><li>Azure</li></ul>
+            <dl class="block__hash mono">
+              <div><dt>prev</dt><dd data-prev>0000000000…000000</dd></div>
+              <div><dt>hash</dt><dd data-hash>—</dd></div>
+              <div><dt>nonce</dt><dd data-nonce>0000</dd></div>
+            </dl>
+          </li>
+          <li class="block" data-block="02" data-time="2016 — 2018" data-org="Ingeniería Informática Interactiva">
+            <div class="block__meta mono">
+              <span class="block__id">02</span>
+              <span data-i18n="b2.where">Mollet del Vallès</span>
+              <span class="block__status" data-status data-i18n="chain.linking">Linking…</span>
+            </div>
+            <h3 data-i18n="b2.org">Ingeniería Informática Interactiva</h3>
+            <p class="block__role"><span data-i18n="b2.role">Support technician</span><span class="mono" data-i18n="b2.time">Oct 2016 — Feb 2018</span></p>
+            <div data-content>
+              <ul class="block__list">
+                <li data-i18n="b2.1">Customer support for the Soft Sumind ERP, new modules such as the sales circuit, and bug fixes.</li>
+                <li data-i18n="b2.2">Satellite programs that read barcodes on delivery notes and invoices so the documents did not have to be typed in.</li>
+              </ul>
+            </div>
+            <ul class="tags mono"><li>Visual FoxPro</li><li>Soft Sumind</li><li>ERP</li></ul>
+            <dl class="block__hash mono">
+              <div><dt>prev</dt><dd data-prev>0000000000…000000</dd></div>
+              <div><dt>hash</dt><dd data-hash>—</dd></div>
+              <div><dt>nonce</dt><dd data-nonce>0000</dd></div>
+            </dl>
+          </li>
+          <li class="block" data-block="01" data-time="2012 — 2014" data-org="Pharma Diferent Format">
+            <div class="block__meta mono">
+              <span class="block__id">01</span>
+              <span data-i18n="b1.where">Fontpineda, Pallejà</span>
+              <span class="block__status" data-status data-i18n="chain.linking">Linking…</span>
+            </div>
+            <h3 data-i18n="b1.org">Pharma Diferent Format</h3>
+            <p class="block__role"><span data-i18n="b1.role">Graphic design technician</span><span class="mono" data-i18n="b1.time">Feb 2012 — Oct 2014</span></p>
+            <div data-content>
+              <ul class="block__list">
+                <li data-i18n="b1.1">Packaging for pharmaceutical, cosmetic and veterinary products, each piece following a specification and an ISO standard.</li>
+              </ul>
+            </div>
+            <ul class="tags mono"><li>packaging</li><li>ISO</li><li>Photoshop</li><li>Illustrator</li></ul>
+            <dl class="block__hash mono">
+              <div><dt>prev</dt><dd data-prev>0000000000…000000</dd></div>
+              <div><dt>hash</dt><dd data-hash>—</dd></div>
+              <div><dt>nonce</dt><dd data-nonce>0000</dd></div>
+            </dl>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <header class="section__head">
+        <span class="mono section__index">04</span>
+        <h2 class="mono section__label" data-i18n="edu.label">Education</h2>
+      </header>
+      <div class="edu">
+        <article>
+          <p class="mono years">2013 — 2015</p>
+          <h3>DAM</h3>
+          <p data-i18n="edu.damS">Higher vocational · Monlau</p>
+          <p data-i18n="edu.damD">Multiplatform Application Development</p>
+        </article>
+        <article>
+          <p class="mono years">2010 — 2012</p>
+          <h3>ASIR / ASIX</h3>
+          <p data-i18n="edu.asirS">Intermediate vocational · Monlau</p>
+          <p data-i18n="edu.asirD">Network Systems Administration</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <header class="section__head">
+        <span class="mono section__index">05</span>
+        <h2 class="mono section__label" data-i18n="stack.label">Stack</h2>
+      </header>
+      <div class="stack">
+        <div>
+          <h3 class="mono" data-i18n="stack.code">Code</h3>
+          <ul>
+            <li>C#</li><li>.NET</li><li>ASP.NET</li><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>SQL</li><li>Java</li><li>PHP</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mono" data-i18n="stack.platform">Platform</h3>
+          <ul>
+            <li>Azure</li><li>Docker</li><li>Kubernetes</li><li>Podman</li><li>RabbitMQ</li><li>Git</li><li>Jenkins</li><li>Linux</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mono" data-i18n="stack.data">Data</h3>
+          <ul>
+            <li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>Redis</li><li>MongoDB</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mono" data-i18n="stack.design">Design</h3>
+          <ul>
+            <li>Photoshop</li><li>Illustrator</li><li>packaging</li><li>web</li>
+          </ul>
+        </div>
+        <p class="langs mono"><span data-i18n="lang.spoken">Languages</span> · <span data-i18n="lang.list" data-i18n-html><b>Catalan</b> native · <b>Spanish</b> native · <b>English</b> advanced</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="music">
+      <header class="section__head">
+        <span class="mono section__index">06</span>
+        <h2 class="mono section__label" data-i18n="music.label">Music</h2>
+      </header>
+      <p class="manifesto__text" data-i18n="music.lead">Music has me. I call it passion so it sounds voluntary.</p>
+      <p class="mono" style="margin: 22px 0 28px; color: var(--muted)" data-i18n="music.as">Released as Didac V.M.</p>
+      <div class="players">
+        <div class="player player--spotify">
+          <iframe title="Didac V.M. on Spotify" src="https://open.spotify.com/embed/artist/3RDfBjQJpd2E9iW1OG8zkF?utm_source=generator" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        </div>
+        <div class="player player--sound">
+          <iframe title="purplehue 95 on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/purplehue95&amp;color=%23d6ff3c&amp;visual=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false"></iframe>
+        </div>
+      </div>
+      <nav class="discog" aria-label="Bandcamp">
+        <a href="https://didacvm.bandcamp.com/album/stop-the-problems" target="_blank" rel="noopener"><span>stop the problems</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/ddm" target="_blank" rel="noopener"><span>DDM</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/beat-stash-number-two" target="_blank" rel="noopener"><span>beat stash number two</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/shadow-walking" target="_blank" rel="noopener"><span>shadow walking</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/running-for-my-life" target="_blank" rel="noopener"><span>running for my life</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/eighteen" target="_blank" rel="noopener"><span>eighteen</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/breakcore-tonight" target="_blank" rel="noopener"><span>Breakcore Tonight</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/nojazzz" target="_blank" rel="noopener"><span>NOJAzzz</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/synth-surge" target="_blank" rel="noopener"><span>Synth Surge</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/beat-stash-1" target="_blank" rel="noopener"><span>beat stash 1</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/tribe" target="_blank" rel="noopener"><span>TRIbe</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/sculpture" target="_blank" rel="noopener"><span>sculpture</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/soricidae" target="_blank" rel="noopener"><span>Soricidae</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/14-minutes-and-29-seconds-without-digital" target="_blank" rel="noopener"><span>14 minutes and 29 seconds without digital</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/chrysanthemum" target="_blank" rel="noopener"><span>Chrysanthemum</span><span class="mono">↗</span></a>
+        <a href="https://didacvm.bandcamp.com/album/humanism" target="_blank" rel="noopener"><span>HUMANISM</span><span class="mono">↗</span></a>
+      </nav>
+    </section>
+
+    <section class="section" id="gallery">
+      <header class="section__head">
+        <span class="mono section__index">07</span>
+        <h2 class="mono section__label" data-i18n="gallery.label">Gallery</h2>
+      </header>
+      <p class="manifesto__text" data-i18n="gallery.lead">Pictures edited until the signal breaks.</p>
+      <p class="mono" style="margin: 22px 0"><a href="https://www.instagram.com/purple.gl1tch/" target="_blank" rel="noopener" data-i18n="gallery.open">Open Instagram</a></p>
+      <div class="players">
+        <div class="player player--ig">
+          <iframe title="Instagram purple.gl1tch" loading="lazy" src="https://www.instagram.com/purple.gl1tch/embed/"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <header class="section__head">
+        <span class="mono section__index">08</span>
+        <h2 class="mono section__label" data-i18n="contact.label">Contact</h2>
+      </header>
+      <div class="contact">
+        <div>
+          <h2 data-i18n="contact.title" data-i18n-html>If it has no owner, <em>send it here</em>.</h2>
+          <p style="margin-top: 18px; color: var(--fg-dim); max-width: 42ch" data-i18n="contact.note">At the company, the project without a role came to me. Same address now.</p>
+        </div>
+        <nav class="contact__links">
+          <a href="mailto:vallhonesta2@gmail.com"><span class="mono" data-i18n="contact.mail">Email</span><span>vallhonesta2@gmail.com</span></a>
+          <a href="tel:+34658026189"><span class="mono" data-i18n="contact.phone">Phone</span><span>+34 658 026 189</span></a>
+          <a href="https://www.linkedin.com/in/didac-vallhonesta-mendoza-10149212a" target="_blank" rel="noopener"><span class="mono" data-i18n="contact.li">LinkedIn</span><span>↗</span></a>
+          <a href="https://didacvm.bandcamp.com/" target="_blank" rel="noopener"><span class="mono">Bandcamp</span><span>↗</span></a>
+          <a href="https://open.spotify.com/artist/3RDfBjQJpd2E9iW1OG8zkF" target="_blank" rel="noopener"><span class="mono">Spotify</span><span>↗</span></a>
+          <a href="https://soundcloud.com/purplehue95" target="_blank" rel="noopener"><span class="mono">SoundCloud</span><span>↗</span></a>
+          <a href="https://www.instagram.com/purple.gl1tch/" target="_blank" rel="noopener"><span class="mono">Instagram</span><span>↗</span></a>
+          <a href="https://purpleglitch.atabook.org/" target="_blank" rel="noopener"><span class="mono" data-i18n="contact.book">Guestbook</span><span>↗</span></a>
+          <a id="cv-link-2" href="assets/cv/didac-vallhonesta-mendoza-en.pdf" download><span class="mono" data-i18n="contact.cv">Download CV</span><span>↓</span></a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>Didac Vallhonesta Mendoza</span>
+    <span data-i18n="footer.line">Barcelona · built as a static site</span>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
