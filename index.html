@@ -69,6 +69,7 @@
       <a href="#about"><span class="mono">01</span><span data-i18n="nav.about">About</span></a>
       <a href="#practice"><span class="mono">02</span><span data-i18n="nav.practice">Practice</span></a>
       <a href="#chain"><span class="mono">03</span><span data-i18n="nav.experience">Experience</span></a>
+      <a href="#education"><span class="mono">04</span><span data-i18n="nav.education">Education</span></a>
       <a href="#stack"><span class="mono">05</span><span data-i18n="nav.stack">Stack</span></a>
       <a href="#music"><span class="mono">06</span><span data-i18n="nav.music">Music</span></a>
       <a href="#contact"><span class="mono">08</span><span data-i18n="nav.contact">Contact</span></a>
@@ -82,7 +83,7 @@
       <button class="btn btn--ghost theme-toggle" type="button" id="theme" aria-label="Switch to light theme" aria-pressed="false">
         <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       </button>
-      <a class="btn btn--solid mono" href="#contact" data-i18n="nav.talk">Let’s talk</a>
+      <a class="btn btn--solid mono" href="#contact" data-i18n="nav.talk">Contact</a>
       <button class="btn btn--ghost mono menu-toggle" type="button" id="menu-open" aria-expanded="false" aria-controls="menu" data-i18n="nav.menu">Menu</button>
     </div>
   </header>
@@ -121,24 +122,25 @@
         <span>Vallhonesta</span>
         <span>Mendoza</span>
       </h1>
-      <p class="hero__kicker" data-i18n="hero.kicker" data-i18n-html>Software by day, <em>noise</em> after. The picture is finished when it <em>breaks</em>.</p>
+      <p class="hero__kicker" data-i18n="hero.kicker" data-i18n-html>Programmer and developer, with a parallel practice in music and photography.</p>
       <div class="hero__layout">
         <div>
-          <p class="hero__intro" data-i18n="hero.intro" data-i18n-html>Full stack developer for almost ten years, then the work I keep when the job ends: programs, music as <strong>Didac V.M.</strong>, and photographs edited until they glitch, as <strong>purple.gl1tch</strong>. I learn the language the project needs.</p>
+          <p class="hero__intro" data-i18n="hero.intro" data-i18n-html>Nearly ten years as a full stack developer, most recently on an ERP migration to .NET, Angular and Azure. I also release music as <strong>Didac V.M.</strong> and publish edited photographs as <strong>purple.gl1tch</strong>.</p>
           <dl class="hero__facts">
             <div><dt class="mono" data-i18n="fact.now">Now</dt><dd data-i18n="fact.nowv">Independent</dd></div>
             <div><dt class="mono" data-i18n="fact.last">Last role</dt><dd data-i18n="fact.lastv">Full stack, III</dd></div>
-            <div><dt class="mono" data-i18n="fact.focus">Focus</dt><dd data-i18n="fact.focusv">Code, sound, image</dd></div>
+            <div><dt class="mono" data-i18n="fact.focus">Focus</dt><dd data-i18n="fact.focusv">Software, music, photography</dd></div>
             <div><dt class="mono" data-i18n="fact.base">Base</dt><dd data-i18n="fact.basev">Barcelona</dd></div>
           </dl>
           <a class="hero__scroll mono" href="#chain">
-            <span data-i18n="hero.scroll">Read the chain</span>
+            <span data-i18n="hero.scroll">See experience</span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
           </a>
         </div>
         <figure class="portrait">
           <img src="assets/img/portrait.jpg" width="640" height="800" alt="Didac Vallhonesta Mendoza">
-          <figcaption class="mono"><span>Fig. 01</span><span>Didac Vallhonesta Mendoza</span></figcaption>
+          <canvas aria-hidden="true"></canvas>
+          <figcaption class="mono"><span>Portrait</span><span>Didac Vallhonesta Mendoza</span></figcaption>
         </figure>
       </div>
     </section>
@@ -159,7 +161,7 @@
         <span class="mono section__index">01</span>
         <h2 class="mono section__label" data-i18n="about.label">About</h2>
       </header>
-      <p class="manifesto__text" data-i18n="about.text" data-i18n-html>A new project does not put me off. I learn quickly, I am easy to work with, and I try to make what I deliver <em>clear enough to use</em>. Graphic design came first. Software stayed.</p>
+      <p class="manifesto__text" data-i18n="about.text" data-i18n-html>I take on new projects readily, including in languages or subjects I do not already know. I learn quickly, I work well with other people, and I try to make what I deliver clear enough to use. I started in graphic design and then moved into software.</p>
     </section>
 
     <section class="section" id="practice">
@@ -171,17 +173,17 @@
         <article class="lane">
           <p class="mono lane__tag">01</p>
           <h3 data-i18n="lane.code">Code</h3>
-          <p data-i18n="lane.codeText">The day job was development: systems that have to work, mostly backend, still hands-on.</p>
+          <p data-i18n="lane.codeText">Most of my professional work has been backend development, with frontend and deployment when the project required it.</p>
         </article>
         <article class="lane">
           <p class="mono lane__tag">02</p>
           <h3 data-i18n="lane.sound">Sound</h3>
-          <p data-i18n="lane.soundText">Music is the fixation. I write it, master it, and put it out as Didac V.M.</p>
+          <p data-i18n="lane.soundText">I write and master music, released under the name Didac V.M.</p>
         </article>
         <article class="lane">
           <p class="mono lane__tag">03</p>
           <h3 data-i18n="lane.image">Image</h3>
-          <p data-i18n="lane.imageText">Photos get cut, shifted and coloured until the picture breaks on purpose.</p>
+          <p data-i18n="lane.imageText">I edit photographs, including glitch work published as purple.gl1tch.</p>
         </article>
       </div>
     </section>
@@ -192,14 +194,14 @@
         <h2 class="mono section__label" data-i18n="chain.label">Experience</h2>
       </header>
       <div class="chain__intro">
-        <h3 class="chain__title" data-i18n="chain.title" data-i18n-html>The <em>chain</em></h3>
+        <h3 class="chain__title" data-i18n="chain.title" data-i18n-html>Professional experience</h3>
         <div class="chain__lede">
-          <p data-i18n="chain.lede">Each role is hashed with SHA-256 in your browser and linked to the block before it. Change a line and every newer block breaks until you re-mine the chain.</p>
+          <p data-i18n="chain.lede">Roles are listed from the most recent. Each one is linked to the previous with a SHA-256 hash, calculated in the browser. If you edit a line, the later roles are marked out of date until you recalculate.</p>
           <div class="chain__controls">
-            <button class="btn btn--ghost mono" type="button" id="tamper" aria-pressed="false" data-i18n="chain.tamper">Tamper with history</button>
-            <button class="btn btn--solid mono" type="button" id="remine" hidden data-i18n="chain.remine">Re-mine the chain</button>
+            <button class="btn btn--ghost mono" type="button" id="tamper" aria-pressed="false" data-i18n="chain.tamper">Edit text</button>
+            <button class="btn btn--solid mono" type="button" id="remine" hidden data-i18n="chain.remine">Recalculate</button>
           </div>
-          <p class="mono chain__hint" id="tamper-hint" hidden data-i18n="chain.hint">Edit a bullet. The hash is the proof.</p>
+          <p class="mono chain__hint" id="tamper-hint" hidden data-i18n="chain.hint">Edit a bullet point. Later roles stay out of date until you recalculate.</p>
         </div>
       </div>
       <div class="chain-layout">
@@ -218,13 +220,13 @@
               <span class="block__status" data-status data-i18n="chain.linking">Linking…</span>
             </div>
             <h3 data-i18n="b4.org">Independent</h3>
-            <p class="block__role"><span data-i18n="b4.role">Software, music, image</span><span class="mono" data-i18n="b4.time">2026 —</span></p>
+            <p class="block__role"><span data-i18n="b4.role">Software, music and photography</span><span class="mono" data-i18n="b4.time">2026 —</span></p>
             <div data-content>
               <ul class="block__list">
-                <li data-i18n="b4.1">Programs and utilities, mostly when the problem is visual or a game: shader systems, live shader viewers, textures and physics in mods.</li>
-                <li data-i18n="b4.2">Music written and mastered, released as Didac V.M. on Bandcamp, Spotify and SoundCloud.</li>
-                <li data-i18n="b4.3">Photographs edited until they glitch, published as purple.gl1tch.</li>
-                <li data-i18n="b4.4">The list does not close. If something else comes up, I learn it and I do it.</li>
+                <li data-i18n="b4.1">I write programs and small tools, especially when the problem is visual or related to games: shader systems, live shader viewers, textures and physics in mods.</li>
+                <li data-i18n="b4.2">I write and master music, released as Didac V.M. on Bandcamp, Spotify and SoundCloud.</li>
+                <li data-i18n="b4.3">I edit photographs, including glitch work published as purple.gl1tch.</li>
+                <li data-i18n="b4.4">I keep learning new tools when a project needs them.</li>
               </ul>
             </div>
             <ul class="tags mono"><li>C#</li><li>shaders</li><li>Python</li><li>Photoshop</li></ul>
@@ -363,7 +365,7 @@
         <span class="mono section__index">06</span>
         <h2 class="mono section__label" data-i18n="music.label">Music</h2>
       </header>
-      <p class="manifesto__text" data-i18n="music.lead">Music has me. I call it passion so it sounds voluntary.</p>
+      <p class="manifesto__text" data-i18n="music.lead">Music written and mastered under the name Didac V.M.</p>
       <p class="mono" style="margin: 22px 0 28px; color: var(--muted)" data-i18n="music.as">Released as Didac V.M.</p>
       <div class="players">
         <div class="player player--spotify">
@@ -398,7 +400,7 @@
         <span class="mono section__index">07</span>
         <h2 class="mono section__label" data-i18n="gallery.label">Gallery</h2>
       </header>
-      <p class="manifesto__text" data-i18n="gallery.lead">Pictures edited until the signal breaks.</p>
+      <p class="manifesto__text" data-i18n="gallery.lead">Edited photographs, including glitch work, published as purple.gl1tch.</p>
       <p class="mono" style="margin: 22px 0"><a href="https://www.instagram.com/purple.gl1tch/" target="_blank" rel="noopener" data-i18n="gallery.open">Open Instagram</a></p>
       <div class="players">
         <div class="player player--ig">
@@ -414,8 +416,8 @@
       </header>
       <div class="contact">
         <div>
-          <h2 data-i18n="contact.title" data-i18n-html>If it has no owner, <em>send it here</em>.</h2>
-          <p style="margin-top: 18px; color: var(--fg-dim); max-width: 42ch" data-i18n="contact.note">At the company, the project without a role came to me. Same address now.</p>
+          <h2 data-i18n="contact.title" data-i18n-html>Get in touch.</h2>
+          <p style="margin-top: 18px; color: var(--fg-dim); max-width: 42ch" data-i18n="contact.note">For software work, music or photography, use the details on the right.</p>
         </div>
         <nav class="contact__links">
           <a href="mailto:vallhonesta2@gmail.com"><span class="mono" data-i18n="contact.mail">Email</span><span>vallhonesta2@gmail.com</span></a>
@@ -434,7 +436,7 @@
 
   <footer class="footer mono">
     <span>Didac Vallhonesta Mendoza</span>
-    <span data-i18n="footer.line">Barcelona · built as a static site</span>
+    <span data-i18n="footer.line">Barcelona</span>
   </footer>
 
   <script src="assets/js/i18n.js"></script>

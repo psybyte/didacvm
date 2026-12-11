@@ -116,7 +116,7 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 }
 .nav__links { display: flex; gap: 4px; margin-left: auto; }
 .nav__links a {
-  padding: 8px 12px;
+  padding: 8px 8px;
   border-radius: 999px;
   color: var(--fg-dim);
   transition: color 0.25s, background-color 0.25s;
@@ -202,8 +202,24 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
   display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(220px, 0.7fr);
   gap: clamp(24px, 4vw, 64px); align-items: end; margin-top: clamp(28px, 4vw, 48px);
 }
-.portrait { background: #1a1c16; border-left: 6px solid var(--signal); }
-.portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 28%; }
+.portrait {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--bg-3);
+  border-left: 6px solid var(--signal);
+}
+.portrait img,
+.portrait canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.portrait img { object-fit: cover; object-position: center 28%; }
+.portrait canvas { opacity: 0; transition: opacity 0.6s; }
+.portrait.gl-ready canvas { opacity: 1; }
+.portrait.gl-ready img { opacity: 0; }
 .portrait figcaption, .plate-cap {
   display: flex; justify-content: space-between; gap: 12px;
   margin-top: 8px; color: var(--muted);
