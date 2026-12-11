@@ -116,9 +116,10 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 }
 .nav__links { display: flex; gap: 4px; margin-left: auto; }
 .nav__links a {
-  padding: 8px 8px;
+  padding: 8px 7px;
   border-radius: 999px;
   color: var(--fg-dim);
+  white-space: nowrap;
   transition: color 0.25s, background-color 0.25s;
 }
 .nav__links a:hover,
@@ -253,10 +254,9 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 }
 .manifesto__text em { font-style: italic; color: var(--signal); }
 
-.lanes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); margin-top: 8px; }
+.lanes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); margin-top: clamp(48px, 7vw, 88px); }
 .lane { padding-top: 18px; border-top: 1px solid var(--line-strong); }
-.lane__tag { color: var(--signal); }
-.lane h3 { margin: 12px 0; font-family: var(--serif); font-size: clamp(2rem, 3vw, 3rem); font-weight: 400; line-height: 0.95; }
+.lane h3 { margin: 0 0 12px; font-family: var(--serif); font-size: clamp(2rem, 3vw, 3rem); font-weight: 400; line-height: 0.95; }
 .lane h3 em { font-style: italic; }
 .lane p { color: var(--fg-dim); max-width: 42ch; }
 .lane ul { margin-top: 18px; display: grid; gap: 12px; }
@@ -290,7 +290,6 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .block.is-current { border-color: var(--line-strong); background: var(--bg-3); }
 .block.is-invalid { border-color: var(--danger); }
 .block__meta { color: var(--muted); padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px dashed var(--line); align-items: center; }
-.block__id { color: var(--signal); }
 .block__status { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; }
 .block__status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .block.is-mining .block__status { color: var(--signal); }
@@ -347,9 +346,12 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 
 .footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 22px var(--gutter) 32px; border-top: 1px solid var(--line); color: var(--muted); }
 
-@media (max-width: 980px) {
+@media (max-width: 1200px) {
   .nav__links, .nav__status { display: none; }
   .menu-toggle { display: inline-flex; }
+}
+
+@media (max-width: 980px) {
   .hero__layout, .chain__intro, .lanes, .edu, .contact, .discog { grid-template-columns: 1fr; }
 }
 
