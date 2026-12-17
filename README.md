@@ -4,7 +4,7 @@ Portfolio estático, sin build. Pensado para GitHub Pages.
 
 El currículum va como una cadena: cada puesto se hashea con SHA-256 en el navegador y se enlaza al bloque anterior. «Manipular la historia» deja editar las viñetas; si cambias una, los bloques más nuevos se rompen hasta que vuelves a minar.
 
-También están la música (Didac V.M.) y la galería (purple.gl1tch), en inglés por defecto y con botón ES.
+Inglés por defecto, con botón ES. Bajo «Acerca» queda una línea suelta: también hay música y fotografía, con otros nombres, sin enlaces ni secciones.
 
 ## Estructura
 
